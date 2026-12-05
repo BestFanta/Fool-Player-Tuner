@@ -1,0 +1,12 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "dev.fooledit.playertuner.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "AOMAbilityConfigMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
